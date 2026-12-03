@@ -7,6 +7,14 @@ Luyện viết tiếng Nhật: tự viết, AI (DeepSeek) sửa cho đúng và t
 - Sửa một câu hoặc cả đoạn, tự sửa sau khi gửi, bút dạ tô chữ
 - Ghi âm nói tiếng Nhật thành chữ (whisper.cpp chạy local), đọc lại bằng giọng máy, streak
 
+## Giao diện
+
+| Trang chủ | Viết | Đọc lại |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/home.png" width="250" alt="Trang chủ"> | <img src="docs/screenshots/write.png" width="250" alt="Viết nhật ký"> | <img src="docs/screenshots/read.png" width="250" alt="Đọc lại, bút dạ tô chữ"> |
+| **Phỏng vấn thử** | **Note ý tưởng** | **Kho bài** |
+| <img src="docs/screenshots/interview.png" width="250" alt="Phỏng vấn thử"> | <img src="docs/screenshots/notes.png" width="250" alt="Note ý tưởng"> | <img src="docs/screenshots/archive.png" width="250" alt="Kho bài và streak"> |
+
 ## Chạy
 
 ```bash
